@@ -1,0 +1,223 @@
+.wrapper {
+  position: relative;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 16px;
+  border: 1.5px solid #666;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  white-space: nowrap;
+}
+
+.chip:hover {
+  background: var(--bg-hover);
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.label {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 12px;
+}
+
+.dialog {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 1000;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  min-width: 220px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.field {
+  margin-bottom: 10px;
+}
+
+.fieldLabel {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.select {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.select:disabled {
+  opacity: 0.5;
+}
+
+.warning {
+  background: #3a2a00;
+  color: #ffb74d;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: #ef5350;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  flex: 1;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btnPrimary {
+  background: #1976d2;
+  color: white;
+}
+
+.btnPrimary:hover:not(:disabled) {
+  background: #1565c0;
+}
+
+.btnDanger {
+  background: #c62828;
+  color: white;
+}
+
+.btnDanger:hover {
+  background: #b71c1c;
+}
+
+/* u-blox section */
+
+.ubloxSection {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.sectionHeader {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 10px 0 6px;
+}
+
+.sectionHeader:first-child {
+  margin-top: 0;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 8px;
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+
+.infoLabel {
+  color: var(--text-muted);
+}
+
+.infoValue {
+  color: var(--text-secondary);
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 10px;
+}
+
+.btnRow {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.btnSmall {
+  flex: none;
+  padding: 4px 8px;
+  font-size: 11px;
+  background: var(--bg-hover);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.btnSmall:hover {
+  background: var(--border);
+  color: var(--text-primary);
+}
+
+.btnAccent {
+  background: var(--accent-muted);
+  color: #82b1ff;
+  border-color: #264a6e;
+  width: 100%;
+}
+
+.btnAccent:hover {
+  background: #1e4470;
+}
+
+.btnWarn {
+  background: #3a2a00;
+  color: #ffb74d;
+  border-color: #5a4000;
+  width: 100%;
+}
+
+.btnWarn:hover {
+  background: #4a3500;
+}
+
+.detecting {
+  font-size: 11px;
+  color: #ff9800;
+  padding: 4px 0;
+}
+
+.infoMuted {
+  font-size: 11px;
+  color: var(--text-muted);
+  padding: 4px 0;
+}

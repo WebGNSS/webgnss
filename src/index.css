@@ -1,0 +1,62 @@
+:root {
+  /* Surface layers (darkest to lightest) */
+  --bg-base: #141417;
+  --bg-surface: #1c1c21;
+  --bg-elevated: #242429;
+  --bg-hover: #2c2c33;
+
+  /* Borders */
+  --border: #2e2e36;
+  --border-subtle: #262630;
+
+  /* Text */
+  --text-primary: #e4e4e8;
+  --text-secondary: #9a9aa6;
+  --text-muted: #6b6b78;
+
+  /* Accent */
+  --accent: #3b82f6;
+  --accent-muted: #1d3a6e;
+
+  /* Scrollbar */
+  --scrollbar: #3a3a44;
+  --scrollbar-hover: #4a4a55;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-base);
+  color: var(--text-primary);
+}
+
+#root {
+  height: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-hover);
+}

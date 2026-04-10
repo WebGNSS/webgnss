@@ -1,0 +1,32 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 7px 16px;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  flex-shrink: 0;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.fix {
+  padding: 1px 8px;
+  border-radius: 3px;
+  background: #3a1515;
+  color: #e57373;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.fixOk {
+  background: #0f2e0f;
+  color: #81c784;
+}
+
+.item {
+  white-space: nowrap;
+}
